@@ -1,0 +1,30 @@
+# ===== Personal data: never upload =====
+# CV, cover letters, candidate profile
+profile/*
+!profile/PUT_YOUR_DOCUMENTS_HERE.txt
+
+# Tailored applications for each company
+applications/
+
+# Daily reports, tracker, Excel files, logs
+jobs/
+
+# Scripts that contain the text of your personal cover letters
+scripts/letters_*.py
+
+# ===== Secrets =====
+.env
+*.token
+.claude/settings.local.json
+
+# ===== Generated / temporary files =====
+scripts/__pycache__/
+*.pyc
+*.log
+~$*
+
+# Local helper files from the token check
+check_token.cmd
+scripts/check_token.ps1 
+
+

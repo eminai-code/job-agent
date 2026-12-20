@@ -1,0 +1,7 @@
+Put your documents in this folder, e.g.:
+  Resume.pdf
+  Anschreiben.pdf 
+  Cover Lette.docx
+
+Do NOT put passwords here. Log in to LinkedIn, Xing and StepStone yourself in Chrome;
+the agent uses that existing session.
